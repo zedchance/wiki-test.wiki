@@ -28,7 +28,7 @@ You can call `!b help` with a command name after to show information on how to u
 
 ## Levels
 
-`!b lvl` shows all the available commands.  
+Use `!b help levels` to see all level commands
 
 Category | Command | Description
 --- | --- | ---
@@ -37,6 +37,8 @@ Levels | `lvl` | shows all available level lookup commands
 | | `kc` | shows boss kill counts
 | | `99s` | shows level 99s
 | | `xp` | shows weekly activity
+
+`!b lvl` shows all the available commands.  
 
 <img src="https://github.com/zedchance/wiki-test/raw/master/screenshots/lvl_light.png" width="400">
 
@@ -55,7 +57,7 @@ Levels | `lvl` | shows all available level lookup commands
 <img src="https://github.com/zedchance/wiki-test/raw/master/screenshots/total_zezima_light.png" width="250">
 
 ```
-!b kc bluetrane
+!b kc bluetrane`
 ```
 
 <img src="https://github.com/zedchance/wiki-test/raw/master/screenshots/kc_light.png" width="480">
@@ -93,8 +95,18 @@ Scores | `bounty` | shows bounty hunter score and rank
 <img src="https://github.com/zedchance/wiki-test/raw/master/screenshots/clues_light.png" width="450">
 
 ## Calculators
-`!b help calculators` can be used to see all available calculators with short descriptions.  
+`!b help calculators` can be used to see all available calculators with short descriptions.
+
+Category | Command | Description
+--- | --- | ---
+Calculators | `tasks` | Calculates estimated slayer tasks remaining
+| | `wines` | Calculates wines needed to level 99
+| | `zeah` | Blood and Soul runecrafting calculator
+| | `rooftop` | Rooftop agility course calculator
+
 <img src="https://github.com/zedchance/wiki-test/raw/master/screenshots/calculators_light.png" width="400">
+
+### Example usage
 
 ```
 !b wines zezima
@@ -109,9 +121,18 @@ Scores | `bounty` | shows bounty hunter score and rank
 <img src="https://github.com/zedchance/wiki-test/raw/master/screenshots/rooftop_light.png" width="450">
 
 ## Links
-The bot can return useful URLs for an easy way to share/lookup a link.
-`!b help links` shows a list of available commands.  
+The bot can return useful URLs for an easy way to share/lookup a link. `!b help links` shows a list of available commands.  
+
+Category | Command | Description
+--- | --- | ---
+Links | `hiscore` | Links to hisore page for a user
+| | `wiki` | Links to wiki page for a search
+| | `price` | Responds with information about an item from the Grand Exchange 
+| | `rsbuddy` | Links to the RSBuddy page of a search
+
 <img src="https://github.com/zedchance/wiki-test/raw/master/screenshots/links_light.png" width="550">
+
+### Example usage
 
 ```
 !b price trident
