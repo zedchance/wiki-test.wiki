@@ -108,7 +108,7 @@ The `kc` command retrieves hiscore data and shows all boss kill counts.
 #### Example usage
 
 ```
-!b kc bluetrane`
+!b kc bluetrane
 ```
 
 <img src="https://github.com/zedchance/wiki-test/raw/master/screenshots/kc_light.png" width="480">
