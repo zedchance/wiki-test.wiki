@@ -24,7 +24,7 @@ You can call `!b help` with a command name after to show information on how to u
 ```
 !b help attack
 ```
-<img src="screenshots/help_att_light.png" width="350">
+<img src="https://github.com/zedchance/wiki-test/raw/master/screenshots/help_att_light.png" width="350">
 
 ## Levels
 
@@ -38,7 +38,7 @@ Levels | `lvl` | shows all available level lookup commands
 | | `99s` | shows level 99s
 | | `xp` | shows weekly activity
 
-<img src="screenshots/lvl_light.png" width="400">
+<img src="https://github.com/zedchance/wiki-test/raw/master/screenshots/lvl_light.png" width="400">
 
 ### Example usage
 
@@ -46,31 +46,31 @@ Levels | `lvl` | shows all available level lookup commands
 !b attack bluetrane
 ```
 
-<img src="screenshots/att_command_light.png" width="250">
+<img src="https://github.com/zedchance/wiki-test/raw/master/screenshots/att_command_light.png" width="250">
 
 ```
 !b total zezima
 ```
 
-<img src="screenshots/total_zezima_light.png" width="250">
+<img src="https://github.com/zedchance/wiki-test/raw/master/screenshots/total_zezima_light.png" width="250">
 
 ```
 !b kc bluetrane`
 ```
 
-<img src="screenshots/kc_light.png" width="480">
+<img src="https://github.com/zedchance/wiki-test/raw/master/screenshots/kc_light.png" width="480">
 
 ```
 !b 99s bluetrane
 ```
 
-<img src="screenshots/99s_light.png" width="200">
+<img src="https://github.com/zedchance/wiki-test/raw/master/screenshots/99s_light.png" width="200">
 
 ```
 !b xp bluetrane
 ```
 
-<img src="screenshots/xp_light.png" width="430">  
+<img src="https://github.com/zedchance/wiki-test/raw/master/screenshots/xp_light.png" width="430">  
 > This pulls data from [Crystal Math Labs](https://crystalmathlabs.com).
 
 ## Scores
@@ -82,7 +82,7 @@ Scores | `bounty` | shows bounty hunter score and rank
 | | `lms` | shows LMS scores and rank
 | | `clues` | shows clue scrolls for a user
 
-<img src="screenshots/scores_light.png" width="350">
+<img src="https://github.com/zedchance/wiki-test/raw/master/screenshots/scores_light.png" width="350">
 
 ### Example usage
 
@@ -90,34 +90,34 @@ Scores | `bounty` | shows bounty hunter score and rank
 !b clues bluetrane
 ```
 
-<img src="screenshots/clues_light.png" width="450">
+<img src="https://github.com/zedchance/wiki-test/raw/master/screenshots/clues_light.png" width="450">
 
 ## Calculators
 `!b help calculators` can be used to see all available calculators with short descriptions.  
-<img src="screenshots/calculators_light.png" width="400">
+<img src="https://github.com/zedchance/wiki-test/raw/master/screenshots/calculators_light.png" width="400">
 
 ```
 !b wines zezima
 ```
 
-<img src="screenshots/wines_light.png" width="320">
+<img src="https://github.com/zedchance/wiki-test/raw/master/screenshots/wines_light.png" width="320">
 
 ```
 !b rooftop bluetrane
 ```
 
-<img src="screenshots/rooftop_light.png" width="450">
+<img src="https://github.com/zedchance/wiki-test/raw/master/screenshots/rooftop_light.png" width="450">
 
 ## Links
 The bot can return useful URLs for an easy way to share/lookup a link.
 `!b help links` shows a list of available commands.  
-<img src="screenshots/links_light.png" width="550">
+<img src="https://github.com/zedchance/wiki-test/raw/master/screenshots/links_light.png" width="550">
 
 ```
 !b price trident
 ```
 
-<img src="screenshots/ge_light_graph.png" width="500">
+<img src="https://github.com/zedchance/wiki-test/raw/master/screenshots/ge_light_graph.png" width="500">
 
 ```
 !b wiki rune plate
