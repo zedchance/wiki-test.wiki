@@ -4,6 +4,15 @@ Each command starts with `!blue` or `!b`. Summon a list of the bots commands by 
 <img src="screenshots/help_light.png" width="450">
 
 ## Commands
+
+* [Commands](#commands)
+  * [Help](#help)
+  * [Levels](#levels)
+  * [Scores](#scores)
+  * [Calculators](#calculators)
+  * [Links](#links)
+  * [Other commands](#other-commands)
+
 ### Help
 `!b help`. The help command shows a list of all available commands. 
 
