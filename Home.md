@@ -14,4 +14,4 @@ You can test the bot [in my server](https://discord.gg/WUsZ5Hf). Make sure to ch
 
 ## Contributing
 
-Contribution to the project is welcome! Please check out the [guidelines](CONTRIBUTING.md).
+Contribution to the project is welcome! Please check out the [guidelines](https://github.com/zedchance/blues_bot.py/blob/master/CONTRIBUTING.md).
