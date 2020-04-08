@@ -55,7 +55,7 @@ Levels | `lvl` | shows all available level lookup commands
 <img src="https://github.com/zedchance/wiki-test/raw/master/screenshots/total_zezima_light.png" width="250">
 
 ```
-!b kc bluetrane`
+!b kc bluetrane
 ```
 
 <img src="https://github.com/zedchance/wiki-test/raw/master/screenshots/kc_light.png" width="480">
