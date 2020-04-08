@@ -4,15 +4,8 @@ _A Discord bot for pulling Old School Runescape hiscores, generating useful link
 
 * [Try the bot out](#try-the-bot-out)
 * [Contributing](#contributing)
-* [Use](#use)
-* [Commands](#commands)
-  * [Help](#help)
-  * [Levels](#levels)
-  * [Scores](#scores)
-  * [Calculators](#calculators)
-  * [Links](#links)
-  * [Other commands](#other-commands)
-* [Dependencies](#dependencies)
+* [**How to use**](https://github.com/zedchance/wiki-test/wiki/Use)
+* [Dependencies](https://github.com/zedchance/wiki-test/wiki/Dependencies)
 
 ## Try the bot out  
 
