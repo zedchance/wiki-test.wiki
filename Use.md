@@ -2,7 +2,7 @@ Each command starts with `!blue` or `!b`. Summon a list of the bots commands by 
 * `!blue help [command]` to see how to use the command  
 * `!blue help [Category]` to see a description of the category  
 
-<img src="screenshots/help_light.png" width="450">
+<img src="https://github.com/zedchance/wiki-test/raw/master/screenshots/help_light.png" width="500">
 
 # Commands
 
