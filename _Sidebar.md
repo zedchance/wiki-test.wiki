@@ -1,4 +1,4 @@
-# !blue wiki
+# !blue wiki test
 
 * [Home](https://github.com/zedchance/wiki-test/wiki)
 * [How to use](https://github.com/zedchance/wiki-test/wiki/Use)
